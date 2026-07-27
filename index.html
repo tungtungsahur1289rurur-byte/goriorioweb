@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GORIORIO WEBSITE — GTA SA:MP Security Scanner</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="particles"></div>
+<header class="topbar"><div class="brand">🔵 GORIORIO <span>WEBSITE</span></div><div class="status"><i></i> SYSTEM ONLINE</div></header>
+<main class="container">
+  <section class="hero">
+    <div class="badge">🛡️ GTA SA:MP SECURITY CENTER</div>
+    <h1>GORIORIO WEBSITE</h1>
+    <p>Security scanner modern untuk membantu memeriksa file mod, script, CLEO, DLL, ASI, dan file GTA SA:MP yang mencurigakan.</p>
+    <div class="credit">⚡ By Development GORIORIO ⚡</div>
+  </section>
+
+  <section class="stats">
+    <div><b id="scannedCount">0</b><span>File Dipindai</span></div>
+    <div><b id="threatCount">0</b><span>Ancaman</span></div>
+    <div><b id="safeCount">0</b><span>Aman</span></div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>🔍 File Scanner</h2><span class="live">LIVE SCAN</span></div>
+    <div class="upload-grid">
+      <label class="dropzone" id="dropzone"><input type="file" id="fileInput" multiple webkitdirectory directory />
+        <div class="drop-icon">📁</div><b>Pilih folder GTA SA / file</b><small>atau drag & drop file ke sini</small>
+      </label>
+      <div class="actions">
+        <button class="primary" id="scanBtn">⚡ MULAI SCAN</button>
+        <button class="secondary" id="clearBtn">🗑️ RESET</button>
+        <div class="checks"><label><input type="checkbox" id="deepScan" checked> Deep Scan</label><label><input type="checkbox" id="hashScan" checked> SHA-256 Hash</label></div>
+      </div>
+    </div>
+    <div class="progress"><div id="progressFill"></div></div><div id="scanStatus">Belum ada scan.</div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>📊 Hasil Pemeriksaan</h2><button class="export" id="exportBtn">⬇ Export Report</button></div>
+    <div id="result" class="result-empty">Pilih file atau folder GTA SA:MP untuk memulai pemeriksaan.</div>
+  </section>
+
+  <section class="feature-grid">
+    <div class="feature">🧠<b>Heuristic Scan</b><span>Mencari pola mencurigakan pada file yang dapat dibaca browser.</span></div>
+    <div class="feature">🔐<b>SHA-256 Hash</b><span>Membuat fingerprint file untuk pemeriksaan lanjutan.</span></div>
+    <div class="feature">📦<b>Multi File Scan</b><span>Scan banyak file sekaligus dari folder GTA SA.</span></div>
+    <div class="feature">📋<b>Security Report</b><span>Export hasil scan menjadi laporan TXT.</span></div>
+  </section>
+  <footer>GORIORIO WEBSITE • GTA SA:MP SECURITY TOOLS • <b>By Development GORIORIO</b></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
